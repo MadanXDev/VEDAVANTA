@@ -1,0 +1,6 @@
+node_modules
+dist
+/assets
+/NEW_RATE_PRODUCT_MANUVAL_updated.pdf
+/products_database.json
+.git

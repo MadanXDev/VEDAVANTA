@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-forest-950: #091811;
+  --color-forest-900: #0E2419;
+  --color-forest-800: #163626;
+  --color-forest-700: #214B36;
+  --color-cream-50: #FDFBF7;
+  --color-cream-100: #FAF6EE;
+  --color-cream-200: #F1E9DA;
+  --color-cream-300: #E4D7C1;
+  --color-saffron-500: #D96B27;
+  --color-saffron-600: #C25818;
+  --color-gold-400: #DFB563;
+  --color-gold-500: #C68B2C;
+  --color-gold-600: #A5711D;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #FAF6EE;
+    color: #0E2419;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmerSweep {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.luxury-card-shadow {
+  box-shadow: 0 10px 30px -12px rgba(14, 36, 25, 0.08), 0 2px 6px -1px rgba(14, 36, 25, 0.04);
+}
+
+.luxury-card-shadow-hover {
+  box-shadow: 0 22px 44px -14px rgba(14, 36, 25, 0.16), 0 4px 12px -2px rgba(198, 139, 44, 0.12);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F1E9DA;
+}
+::-webkit-scrollbar-thumb {
+  background: #214B36;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C68B2C;
+}
